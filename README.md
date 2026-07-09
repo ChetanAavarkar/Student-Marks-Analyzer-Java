@@ -1,2 +1,21 @@
-# Student-Marks-Analyzer-Java
-A Java console application that analyzes student marks by calculating highest, lowest, average marks, and displaying students who scored above average.
+# Student Marks Analyzer (Java)
+
+## Features
+
+- Store student marks
+- Find highest mark
+- Find lowest mark
+- Calculate average marks
+- Display students scoring above average
+
+## Technologies Used
+
+- Java
+- ArrayList
+- Loops
+- Conditional Statements
+- Methods
+
+## Author
+
+Chetan Aavarkar

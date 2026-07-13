@@ -92,6 +92,34 @@ public class StudentMarksAnalyzer {
 		for (int i = 0; i < marks.size(); i++) {
 			System.out.printf("%-15s %-8.2f %-6s\n", studentNames.get(i), marks.get(i), getGrade(marks.get(i)));
 		}
+
+		System.out.println("\n SORTED STUDENT LISTS");
+		System.out.println("=".repeat(40));
+
+		ArrayList<Integer> indices = new ArrayList<>();
+		for (int i = 0; i < marks.size(); i++) {
+			indices.add(i);
+		}
+
+		//Sort Ascending
+		indices.sort(Comparator.comparingDouble(i -> marks.get(i)));
+		System.out.println("MARKS IN ASCENDING ORDER:");
+		System.out.println("-".repeat(40));
+		System.out.printf("%-15s %-8s %-6s\n", "Student Name", "Marks", "Grade");
+		System.out.println("-".repeat(40));
+		for (int idx : indices) {
+			System.out.printf("%-15s %-8.2f %-6s\n", studentNames.get(idx), marks.get(idx), getGrade(marks.get(idx)));
+		}
+
+		//Sort Descending
+		indices.sort(Comparator.comparingDouble(i -> marks.get(i)).reveresed());
+		System.out.println("MARKS IN DESCENDING ORDER:");
+		System.out.println("-".repeat(40));
+		System.out.printf("%-15s %-8s %-6s\n", "Student Name", "Marks", "Grade");
+		System.out.println("-".repeat(40));
+		for (int idx : indices) {
+			System.out.printf("%-15s %-8.2f %-6s\n", studentNames.get(idx), marks.get(idx), getGrade(marks.get(idx)));
+		}
 		
 		//Students Above Average
 		System.out.println("\nStudents who scored ABOVE AVERAGE:");
